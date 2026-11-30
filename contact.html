@@ -65,6 +65,14 @@
             <input type="tel" name="phone" required>
           </div>
           <div class="form-group">
+            <label for="emdr_before">Have you had EMDR before? <span class="req">(required)</span></label>
+            <select id="emdr_before" name="emdr_before" required>
+              <option value="" disabled selected>Please choose</option>
+              <option value="Yes">Yes</option>
+              <option value="No">No</option>
+            </select>
+          </div>
+          <div class="form-group">
             <label>Message <span class="req">(required)</span></label>
             <textarea name="message" rows="5" placeholder="Tell us about what brings you here..." required></textarea>
           </div>

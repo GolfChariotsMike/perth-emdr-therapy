@@ -332,6 +332,7 @@ body {
 }
 
 .form-group input,
+.form-group select,
 .form-group textarea {
   width: 100%;
   padding: 12px 14px;
@@ -348,12 +349,23 @@ body {
 }
 
 .form-group input:focus,
+.form-group select:focus,
 .form-group textarea:focus {
   border-color: rgba(58,48,37,0.6);
   background: rgba(255,255,255,0.5);
 }
 
 .form-group textarea { resize: vertical; }
+
+.form-group select {
+  cursor: pointer;
+  padding-right: 40px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%233a3025' stroke-width='1.5'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 14px center;
+  -moz-appearance: none;
+  appearance: none;
+}
 
 .submit-btn {
   display: inline-block;
