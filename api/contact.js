@@ -3,7 +3,8 @@ export default async function handler(req, res) {
     return res.status(405).json({ error: 'Method not allowed' });
   }
 
-  const { first_name, last_name, email, phone, message } = req.body;
+  const { first_name, last_name, email, phone, message, emdr_before } = req.body;
+  const emdrBefore = emdr_before === 'Yes' || emdr_before === 'No' ? emdr_before : 'Not answered';
 
   if (!first_name || !last_name || !email || !phone || !message) {
     return res.status(400).json({ error: 'Missing required fields' });
@@ -31,6 +32,7 @@ export default async function handler(req, res) {
           <p><strong>Name:</strong> ${first_name} ${last_name}</p>
           <p><strong>Email:</strong> ${email}</p>
           <p><strong>Phone:</strong> ${phone}</p>
+          <p><strong>Had EMDR before:</strong> ${emdrBefore}</p>
           <p><strong>Message:</strong></p>
           <p>${message.replace(/\n/g, '<br>')}</p>
         `,
