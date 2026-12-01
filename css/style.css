@@ -51,6 +51,7 @@ body {
 }
 
 .nav-desktop a {
+  white-space: nowrap;
   font-family: var(--sans);
   font-size: 13px;
   font-weight: 400;
@@ -623,3 +624,31 @@ body {
   margin-top: 8px;
 }
 .page-content a.about-cta:hover { opacity: 0.8; }
+
+/* ---- OUR PSYCHOLOGISTS PAGE ---- */
+.psych-profile + .psych-profile {
+  margin-top: 48px;
+  padding-top: 48px;
+  border-top: 1px solid rgba(58, 48, 37, 0.25);
+}
+.page-content .psych-profile h2 { margin-bottom: 6px; }
+.page-content p.psych-role {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 19px;
+  color: var(--text);
+  margin-bottom: 24px;
+}
+.page-content p.psych-highlight {
+  display: inline-block;
+  font-weight: 400;
+  color: var(--text);
+  background: var(--bg-light);
+  border-left: 3px solid var(--text);
+  padding: 10px 18px;
+  margin-top: 8px;
+}
+@media (min-width: 769px) and (max-width: 900px) {
+  .nav { padding: 22px 24px; }
+  .nav-desktop { gap: 20px; }
+}
