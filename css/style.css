@@ -632,6 +632,19 @@ body {
   border-top: 1px solid rgba(58, 48, 37, 0.25);
 }
 .page-content .psych-profile h2 { margin-bottom: 6px; }
+.psych-photo {
+  float: right;
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin: 0 0 16px 24px;
+  box-shadow: 0 2px 10px rgba(58, 48, 37, 0.15);
+}
+.psych-profile::after { content: ""; display: block; clear: both; }
+@media (max-width: 480px) {
+  .psych-photo { width: 120px; height: 120px; margin: 0 0 12px 16px; }
+}
 .page-content p.psych-role {
   font-family: var(--serif);
   font-style: italic;
