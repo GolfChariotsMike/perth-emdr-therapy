@@ -178,6 +178,30 @@ body {
   margin-top: 16px;
 }
 
+/* Lead line under the homepage H1 */
+.hero-text h1 {
+  text-wrap: balance;
+}
+
+.hero-text h1 + .hero-lead {
+  margin-top: -10px;
+}
+
+.hero-text .hero-lead {
+  font-family: var(--serif);
+  font-size: clamp(21px, 2vw, 27px);
+  font-style: italic;
+  font-weight: 400;
+  line-height: 1.35;
+  color: var(--text-mid);
+  max-width: 460px;
+  margin-bottom: 24px;
+}
+
+.hero-text .hero-lead + p {
+  margin-top: 0;
+}
+
 /* ---- SERVICES ---- */
 .services-section {
   background: var(--bg-light);
