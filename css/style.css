@@ -524,6 +524,15 @@ body {
   margin-top: 24px;
 }
 
+.contact-info-section .location-map {
+  display: block;
+  width: 100%;
+  max-width: 420px;
+  height: auto;
+  margin: 16px 0 8px;
+  border: 1px solid rgba(58,48,37,0.15);
+}
+
 /* ---- FOOTER ---- */
 .footer {
   background: var(--bg);
