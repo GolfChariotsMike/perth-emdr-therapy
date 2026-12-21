@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Perth EMDR Therapy">
+  <rect width="64" height="64" fill="#3a3025"/>
+  <circle cx="32" cy="32" r="26" fill="none" stroke="#cbbfa8" stroke-width="1.5"/>
+  <text x="32" y="39.5" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-weight="400" fill="#cbbfa8" letter-spacing="0.5">PE</text>
+</svg>
