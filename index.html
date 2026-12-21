@@ -5,6 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>EMDR Therapy in Craigie, Perth | Perth EMDR Therapy</title>
   <meta name="description" content="Evidence-based, trauma-informed EMDR in Craigie, Perth's Northern Suburbs. In-person, secure telehealth, and at-home sessions of 50 or 75 minutes.">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="canonical" href="https://www.perthemdr.com.au/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Perth EMDR Therapy">
@@ -51,7 +54,8 @@
           "streetAddress": "15 Glenunga Way",
           "addressLocality": "Craigie",
           "addressRegion": "WA",
-          "addressCountry": "AU"
+          "addressCountry": "AU",
+          "postalCode": "6025"
         },
         "areaServed": [
           {
@@ -266,16 +270,18 @@
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Inter:wght@300;400;500&display=swap">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet"></noscript>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
   <!-- NAV -->
   <nav class="nav">
-    <a href="index.html" class="nav-logo">Perth EMDR Therapy</a>
+    <a href="/" class="nav-logo">Perth EMDR Therapy</a>
     <div class="nav-desktop">
-      <a href="index.html">Home</a>
+      <a href="/">Home</a>
       <a href="about.html">About</a>
       <a href="psychologists.html">Our Psychologists</a>
       <a href="services.html">Services</a>
@@ -287,7 +293,7 @@
       <span></span>
     </button>
     <div class="nav-menu" id="nav-menu">
-      <a href="index.html">Home</a>
+      <a href="/">Home</a>
       <a href="about.html">About</a>
       <a href="psychologists.html">Our Psychologists</a>
       <a href="services.html">Services</a>
@@ -298,8 +304,14 @@
   <!-- HERO — split: image left, text right -->
   <section class="hero">
     <div class="hero-image">
-      <img src="images/hero-exterior.jpg" alt="Perth EMDR Therapy building and entrance">
-      <img class="hero-waiting" src="images/hero-waiting-room.jpg" alt="Perth EMDR Therapy waiting room">
+      <picture>
+        <source srcset="images/hero-exterior.webp" type="image/webp">
+        <img src="images/hero-exterior.jpg" alt="Perth EMDR Therapy building and entrance" width="1400" height="1050" fetchpriority="high">
+      </picture>
+      <picture>
+        <source srcset="images/hero-waiting-room.webp" type="image/webp">
+        <img class="hero-waiting" src="images/hero-waiting-room.jpg" alt="Perth EMDR Therapy waiting room" width="1086" height="815">
+      </picture>
     </div>
     <div class="hero-text">
       <h1>EMDR Therapy in Perth&rsquo;s Northern Suburbs</h1>
@@ -344,7 +356,10 @@
       <div class="service-card">
         <a href="contact.html">
           <div class="service-card-img">
-            <img src="images/emdr-at-home-lounge.jpg" alt="EMDR Therapy At Home - a calm home lounge room" width="1152" height="768" loading="lazy" decoding="async">
+            <picture>
+              <source srcset="images/emdr-at-home-lounge.webp" type="image/webp">
+              <img src="images/emdr-at-home-lounge.jpg" alt="EMDR Therapy At Home - a calm home lounge room" width="1152" height="768" loading="lazy" decoding="async">
+            </picture>
           </div>
           <div class="service-card-body">
             <h3>EMDR Therapy | At Home</h3>
@@ -409,7 +424,7 @@
     <div class="footer-inner">
       <span class="footer-logo">Perth EMDR Therapy</span>
       <nav class="footer-nav">
-        <a href="index.html">Home</a>
+        <a href="/">Home</a>
         <a href="about.html">About</a>
         <a href="psychologists.html">Our Psychologists</a>
         <a href="services.html">Services</a>
